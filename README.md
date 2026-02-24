@@ -1,0 +1,1 @@
+# lesson-10-after-class-project-power-calculation
